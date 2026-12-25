@@ -1,4 +1,4 @@
-## Lambda, map and sorted functions in python
+## Lambda, map, filter and sorted functions in python
 
 add =lambda a,b :a+b
 print (add(11,22))
@@ -93,3 +93,11 @@ n5 = sorted(n1,key = lambda x:x%10)
 
 print(n4)
 print(n5)
+
+
+def even(n):
+    return n % 2 == 0
+
+a = [1, 2, 3, 4, 5, 6]
+b = filter(even, a)
+print(list(b)) # Convert filter object to a list
